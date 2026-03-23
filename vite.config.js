@@ -7,7 +7,7 @@ export default defineConfig({
     port: 5173,
     proxy: {
       '/api': {
-        target: 'https://onlineauction-backend-qiiy.onrender.com',
+        target: 'https://onlineauction-backend-on6m.onrender.com',
         changeOrigin: true,
       }
     }
