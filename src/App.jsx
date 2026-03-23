@@ -26,22 +26,9 @@ export default function App() {
           <Route path="/register" element={<Register />} />
           <Route path="/products" element={<ViewProducts />} />
           <Route path="/products/:id" element={<ProductDetails />} />
-          <Route
-            path="/add-product"
-            element={
-              <PrivateRoute>
-                <AddProduct />
-              </PrivateRoute>
-            }
-          />
-          <Route
-            path="/my-bids"
-            element={
-              <PrivateRoute>
-                <MyBids />
-              </PrivateRoute>
-            }
-          />
+          <Route path="/add-product" element={<PrivateRoute><AddProduct /></PrivateRoute>} />
+          <Route path="/my-bids" element={<PrivateRoute><MyBids /></PrivateRoute>} />
+          <Route path="*" element={<Navigate to="/" />} />
         </Routes>
       </main>
       <Footer />
